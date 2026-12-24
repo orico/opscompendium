@@ -1,0 +1,1863 @@
+[
+  {
+    "objectID": "chatgpt-definitions.html",
+    "href": "chatgpt-definitions.html",
+    "title": "Definitions",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\nDefinitions\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is a ChatGPT answer describing DataOps, MLOps, GitOps, DevOps, and DevSecOps.\n\nI asked ChatGPT: “what are DataOps, MLOps, GitOps, DevOps and the DevSecOps professions?”\nThe answer:\nDataOps, MLOps, DevOps and GitOps are specialized areas within the field of operations management. DevSecOps is a combination of these areas with a focus on security.\nDataOps is a set of practices that combines data management (data) and information technology operations (Ops). It aims to improve the speed and reliability of data analytics by automating data pipelines and promoting collaboration between data engineers, data scientists, and IT operations professionals.\nMLOps, or machine learning operations, is a set of practices that combines machine learning (ML) and information technology operations (Ops). It aims to improve the speed and reliability of deploying machine learning models into production environments by automating the build, test, and release process, and promoting collaboration between data scientists, machine learning engineers, and IT operations professionals.\nGitOps is a set of practices that uses Git as a single source of truth for declarative infrastructure and application code. It aims to improve the speed and reliability of deploying applications by using Git as the central source of truth for the entire delivery process, from development to production.\nDevOps is a set of practices that combines software development (Dev) and information technology operations (Ops). It aims to shorten the development lifecycle and provide continuous delivery and integration of software.\nDevSecOps is a set of practices that combines DevOps with a focus on security (Sec). It aims to improve the security of the software development and delivery process by integrating security practices into the development lifecycle and promoting collaboration between development, security, and operations teams.\nGenerally, individuals working in these specialized areas of operations management may be referred to as DevOps professionals, DataOps professionals, MLOps professionals, GitOps professionals, or DevSecOps professionals, depending on their specific area of expertise.\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Definitions</span>"
+    ]
+  },
+  {
+    "objectID": "ops-definitions.html",
+    "href": "ops-definitions.html",
+    "title": "Ops Definition Comparisons",
+    "section": "",
+    "text": "Deprecated links",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Ops Definition Comparisons</span>"
+    ]
+  },
+  {
+    "objectID": "ops-definitions.html#deprecated-links",
+    "href": "ops-definitions.html#deprecated-links",
+    "title": "Ops Definition Comparisons",
+    "section": "",
+    "text": "Warning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nDefinition. This address no longer opens: https://dzone.com/articles/dev-vs-ops-and-devops\n\n\n\n\nOps definition comparisons Credit: copied from the original hosted image.\n\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Ops Definition Comparisons</span>"
+    ]
+  },
+  {
+    "objectID": "parts/mlops.html",
+    "href": "parts/mlops.html",
+    "title": "MLOps",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\nPart I of VI\n\n\nI\n\n\n\nPart one\n\n\nMLOps\n\n\n\n\n\n\n\n\nIn this part\n\n\n14 chapters\n\nStart Part I →\n\n\n01MLOps Intro\n02MLOps Teams\n03MLOps Literature\n04MLOps Course\n05MLOps Patterns\n06ML Experiment Management\n07ML Model Monitoring & Alerts\n08MLOps Tools\n09MLOps Deployment\n10Feature Stores & Feature Pipelines\n11Model Formats\n12AI As Data\n13MLOps Interview Questions\n14ML Architecture\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops-intro.html",
+    "href": "mlops/mlops-intro.html",
+    "title": "MLOps Intro",
+    "section": "",
+    "text": "Deprecated links",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>MLOps Intro</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops-intro.html#deprecated-links",
+    "href": "mlops/mlops-intro.html#deprecated-links",
+    "title": "MLOps Intro",
+    "section": "",
+    "text": "Warning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nMLOps without Ops series Part 1. This address no longer opens: https://towardsdatascience.com/mlops-without-much-ops-d17f502f76e8\nPart 2. This address no longer opens: https://towardsdatascience.com/ml-and-mlops-at-a-reasonable-scale-31d2c0782d9c\nPart 3. This address no longer opens: https://towardsdatascience.com/hagakure-for-mlops-the-four-pillars-of-ml-at-reasonable-scale-5a09bd073da\nPart 4. This address no longer opens: https://towardsdatascience.com/the-modern-data-pattern-d34d42216c81\nAs an engineering discipline. This address no longer opens: https://towardsdatascience.com/ml-ops-machine-learning-as-an-engineering-discipline-b86ca4874a3f\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>MLOps Intro</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops-teams.html",
+    "href": "mlops/mlops-teams.html",
+    "title": "MLOps Teams",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart I · MLOps\n\n\nChapter 2 of 14\n\n\n\n\n02\n\n\nMLOps Teams\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is about how an MLOps team is organized, and when the work splits between machine learning engineers and MLOps engineers.\n\nOrganizational structure for MLOps by Aurimas Griciūnas: stages in a data science team’s production development, when you need machine learning engineers, and when you need to split that into MLOps engineers and machine learning engineers.\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>MLOps Teams</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/literature.html",
+    "href": "mlops/literature.html",
+    "title": "MLOps Literature",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart I · MLOps\n\n\nChapter 3 of 14\n\n\n\n\n03\n\n\nMLOps Literature\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is a reading list for operations: the twelve-factor method, data systems, site reliability, and a few programming books.\n\n\n12 Factors. The Twelve-Factor App is a methodology for building scalable and portable SaaS applications. It emphasizes best practices like maintaining a single codebase, isolating dependencies, storing configuration in the environment, treating services as replaceable resources, and enabling fast, stateless, and resilient deployments across consistent environments.\nDesigning Data-Intensive Applications: reliable, maintainable\n\nMedium\n\nGoogle SRE\n\nSite Reliability Engineering\nSite Reliability Workbook\n\nDesigning Distributed Systems: patterns and paradigms\nBuilding Microservices: Designing Fine-Grained Systems\nJez Humble\n\nAccelerate: software and high-performing organizations\nDevOps Handbook\nContinuous Delivery: deployment\nLean Enterprise\n\nClean Code (Java). The first chapters are good.\nClean Code in Python\n\nMedium\nGit\n\nDomain-Driven Design\nThe Complete Python Course\npyVideo\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>MLOps Literature</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops-course.html",
+    "href": "mlops/mlops-course.html",
+    "title": "MLOps Course",
+    "section": "",
+    "text": "Weights & Biases\nThis section is two Weights & Biases courses.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>MLOps Course</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops-course.html#weights-biases",
+    "href": "mlops/mlops-course.html#weights-biases",
+    "title": "MLOps Course",
+    "section": "",
+    "text": "Effective MLOps for data scientists found on archive\nCI/CD using GitOps and W&B found on archive\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>MLOps Course</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops.html",
+    "href": "mlops/mlops.html",
+    "title": "MLOps Patterns",
+    "section": "",
+    "text": "General patterns\nThis section is a catalog of pattern guides, books, roadmaps, courses, and Metaflow notes.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>MLOps Patterns</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops.html#general-patterns",
+    "href": "mlops/mlops.html#general-patterns",
+    "title": "MLOps Patterns",
+    "section": "",
+    "text": "ML product lifecycle patterns, Antony Mayi.\n\n\n\n\nML product lifecycle patterns\n\n\n\nML design patterns book\n\n\n\n\nML design patterns book\n\n\n\n\n\nML design patterns book\n\n\n\nMLOps design patterns\n\n\n\n\nMLOps design patterns\n\n\n\nAwesome MLOps\n\n\n\n\nVisenger Credit: copied from the original hosted image.\n\n\n\n\n\nTable of contents\n\n\n\nMLOps Roadmap\nGoogle’s Practitioners Guide to MLOps: a framework for continuous delivery and automation of machine learning\nState of MLOps\n\n\n\n\nTemplate\n\n\n\nEasy MLOps with PyCaret and MLflow, Moez Ali.\nChallenges and solutions by Iguazio, Yaron Haviv.\n\n\n\n\nIguazio Credit: Iguazio\n\n\n\n\n\nGeneral patterns Credit: copied from the original hosted image.\n\n\n\nStanford CS329. CS 329S: Machine Learning Systems Design. The course goes into how ML systems are built, and how to debug them, find a root cause, and monitor them.\nMetaflow, on Medium.\n\n\n\n1 A high-level review.\n2 The schema.\n3\n4 Amazing. (EJ) Vivek Pandey.\n5 Extra. Jean-Michel D.\n6 Loading and storing data, in the docs.\n\n\n\nHyperparameterHunter. Hyperopt, MLflow, unit tests, concept drift, using Python and Kafka, Javier Rodriguez Zaurin.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>MLOps Patterns</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops.html#patterns-in-practice",
+    "href": "mlops/mlops.html#patterns-in-practice",
+    "title": "MLOps Patterns",
+    "section": "Patterns in practice",
+    "text": "Patterns in practice\nThis section is two end-to-end systems and the tools each one uses.\n\nAn MLOps end-to-end system, “You dont need a bigger boat”, using Metaflow, Snowflake, DBT, Prefect, Great Expectations, Weights & Biases, SageMaker, and Lambda.\nA simplistic end-to-end system: Snowflake, DBT, S3, CometML, Reclist, and SageMaker.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>MLOps Patterns</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops.html#deprecated-links",
+    "href": "mlops/mlops.html#deprecated-links",
+    "title": "MLOps Patterns",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nML product lifecycle patterns. This address no longer opens: https://towardsdatascience.com/understanding-ml-product-lifecycle-patterns-a39c18302452\nEasy mlops with pycaret and mlflow. This address no longer opens: https://towardsdatascience.com/easy-mlops-with-pycaret-mlflow-7fbcbf1e38c6\nChallenges and solutions by iguazio. This address no longer opens: https://towardsdatascience.com/ml-ops-challenges-solutions-and-future-trends-d2e59b74dc6b\n4 (amazing). This address no longer opens: https://towardsdatascience.com/learn-metaflow-in-10-mins-netflixs-python-r-framework-for-data-scientists-2ef124c716e4\n5 (extra). This address no longer opens: https://towardsdatascience.com/be-more-efficient-to-produce-machine-learning-pipeline-with-metaflow-db5f943ebbe7\nHyperparameterHunter, Hyperopt, mlflow, unit test, concept drifts, using python and kafka. This address no longer opens: https://towardsdatascience.com/putting-ml-in-production-ii-logging-and-monitoring-algorithms-91f174044e4e\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>MLOps Patterns</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/experiment-management.html",
+    "href": "mlops/experiment-management.html",
+    "title": "ML Experiment Management",
+    "section": "",
+    "text": "Experiment platforms\nThis section lists experiment management products and short notes on each one.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>ML Experiment Management</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/experiment-management.html#experiment-platforms",
+    "href": "mlops/experiment-management.html#experiment-platforms",
+    "title": "ML Experiment Management",
+    "section": "",
+    "text": "All the alternatives\nCnvrg.io\n\nManage — Easily navigate machine learning with dashboards, reproducible data science, dataset organization, experiment tracking and visualization, a model repository and more\nBuild — Run and track experiments in hyperspeed with the freedom to use any compute environment, framework, programming language or tool — no configuration required\nAutomate — Build more models and automate your machine learning from research to production using reusable components and drag-n-drop interface\n\nComet.ml — Comet lets you track code, experiments, and results on ML projects. It’s fast, simple, and free for open source projects.\nFloyd — notebooks on the cloud, similar to Colab / Kaggle, etc. GPU costs $4/h\nMissing link — RIP",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>ML Experiment Management</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/experiment-management.html#spark",
+    "href": "mlops/experiment-management.html#spark",
+    "title": "ML Experiment Management",
+    "section": "Spark",
+    "text": "Spark\nThis section is Spark API primers and related reading.\n\nRDDs vs datasets vs dataframes\nWhat are RDDs?\nKeras, TF, Spark\nRepartition vs coalesce",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>ML Experiment Management</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/experiment-management.html#databricks",
+    "href": "mlops/experiment-management.html#databricks",
+    "title": "ML Experiment Management",
+    "section": "Databricks",
+    "text": "Databricks\nThis section is Databricks tools, Spark ML, MLflow, and spark-sklearn notes.\n\nKoalas — pandas API on Apache Spark\nIntro to DB on Spark, has some basic sklearn-like tools and other custom operations such as a single-vector-based aggregator for using features as an input to a model\nPyspark.ml\nKeras as a single node (no Spark)\nHorovod for distributed Keras (and more)\nDocumentation (read me; has all libraries)\nMedium tutorial, explains the three pros of Databricks with examples of using native and non-native algorithms\n\nSpark SQL\nMLflow\nStreaming\nSystemML DML using Keras models\n\nSklearn notebook example\nUtilizing Spark nodes for grid searching with sklearn\n\nfrom spark_sklearn import GridSearchCV\n\nHow can we leverage our existing experience with modeling libraries like scikit-learn? We’ll explore three approaches that make use of existing libraries, but still benefit from the parallelism provided by Spark.\nThese approaches are:\n\nGrid Search\nCross Validation\nSampling (random, chronological subsets of data across clusters)\n\nGitHub spark-sklearn (needs to be compared to what Spark has internally)\n\nRef: It’s worth pausing here to note that the architecture of this approach is different than that used by MLlib in Spark. Using spark-sklearn, we’re simply distributing the cross-validation run of each model (with a specific combination of hyperparameters) across each Spark executor. Spark MLlib, on the other hand, will distribute the internals of the actual learning algorithms across the cluster.\nThe main advantage of spark-sklearn is that it enables leveraging the very rich set of machine learning algorithms in scikit-learn. These algorithms do not run natively on a cluster (although they can be parallelized on a single machine) and by adding Spark, we can unlock a lot more horsepower than could ordinarily be used.\nUsing spark-sklearn is a straightforward way to throw more CPU at any machine learning problem you might have. We used the package to reduce the time spent searching and reduce the error for our estimator\n\nAirbnb example using spark and sklearn, cross_val and grid search comparison vs joblib\nTracking experiments\n\nexample\n\nSaving, loading, deployment\n\nAWS SageMaker\nMedium and sklearn random trees\n\nHow to productionalize your model using Databricks Spark 2.0 on YouTube (deprecated, found on archive)",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>ML Experiment Management</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/experiment-management.html#deprecated-links",
+    "href": "mlops/experiment-management.html#deprecated-links",
+    "title": "ML Experiment Management",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nTrains - open source. This address no longer opens: https://heartbeat.fritz.ai/trains-all-aboard-ba92a728eb6d\nBest practices. This address no longer opens: https://www.bi4all.pt/en/news/en-blog/apache-spark-best-practices/ found on archive\nPyspark.ml. This address no longer opens: https://spark.apache.org/docs/latest/api/python/pyspark.ml.html found on archive\nMedium tutorial. This address no longer opens: https://towardsdatascience.com/how-to-train-your-neural-networks-in-parallel-with-keras-and-apache-spark-ea8a3f48cae6\nsystemML notebooks (didnt read). This address no longer opens: https://systemds.apache.org/get-started.html\nRef. This address no longer opens: https://mapr.com/blog/predicting-airbnb-listing-prices-scikit-learn-and-apache-spark/ found on archive\nmachine learning (ebook). This address no longer opens: https://mapr.com/ebook/machine-learning-logistics/ found on archive\nAirbnb example using spark and sklearn,cross_val& grid search comparison vs joblib. This address no longer opens: https://mapr.com/blog/predicting-airbnb-listing-prices-scikit-learn-and-apache-spark/ found on archive\nSklearn example 2, tfidf. This address no longer opens: http://cdn2.hubspot.net/hubfs/438089/notebooks/ML/scikit-learn/demo_-1-_sklearn.html\nAws sagemaker. This address no longer opens: https://docs.databricks.com/applications/mlflow/model-examples.html#scikit-learn-model-deployment-on-sagemaker found on archive\nMedium and sklearn random trees. This address no longer opens: https://towardsdatascience.com/a-different-way-to-deploy-a-python-model-over-spark-2da4d625f73e\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>ML Experiment Management</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops-monitoring-and-alerts.html",
+    "href": "mlops/mlops-monitoring-and-alerts.html",
+    "title": "ML Model Monitoring & Alerts",
+    "section": "",
+    "text": "Monitoring & alerts\nThis section is reading on monitoring models, dependencies, features, and production performance.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>ML Model Monitoring & Alerts</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops-monitoring-and-alerts.html#monitoring-alerts",
+    "href": "mlops/mlops-monitoring-and-alerts.html#monitoring-alerts",
+    "title": "ML Model Monitoring & Alerts",
+    "section": "",
+    "text": "Monitor! Stop being a blind DS\nMonitor your dependencies! Stop being a blind DS\nData science observability for executives\nProduction Machine Learning Monitoring: Outliers, Drift, Explainers & Statistical Performance, youtube, uses alibi-explain (see compendium) and Ali-detect (see compendium)\nMLflow, HyperparameterHunter, Hyperopt, concept drift, unit tests, Javier Rodriguez Zaurin.\nMeta anomaly over multiple models, aggregate\nVidhya on monitoring data & models\nMonitor ML features using Amazon SageMaker Feature Store and AWS Glue DataBrew\n\n\nDrift\nThis subsection is data drift, concept drift, estimators, and Alibi Detect.\n\nData & concept drifts, 2\n(good) Inferring Concept Drift Without Labeled Data. Also talks about stream-based drift by Cloudera — Fast Forward Labs.\nArize.ai\n\nData, concept, feature drifts — various comparisons between train/prod/validation time windows, diff models, A/B testing etc., and how to measure drifts\nModel store, Feature store, evaluation store\nMonitor model performance in production — real-time, biased, delayed, and no ground truth.\nuse cases — i.e., how to use statistical differences/distances\n\nSome advice on Medium, relabel using latest model (can we even trust it?) retrain after.\nAdversarial Validation Approach to Concept Drift Problem in User Targeting Automation Systems at Uber — Previous research on concept drift mostly proposed model retraining after observing performance decreases. However, this approach is suboptimal because the system fixes the problem only after suffering from poor performance on new data. Here, we introduce an adversarial validation approach to concept drift problems in user targeting automation systems. With our approach, the system detects concept drift in new data before making inference, trains a model, and produces predictions adapted to the new data.\nDrift estimator between data sets using random forest; the formula is in the Medium article above; code here at MLBox\nAlibi-detect — is an open-source Python library focused on outlier, adversarial, and drift detection, by Seldon.\nWhat is concept drift and why does it go undetected. Breaking down concept drit and explaining the best methods to avoid it.\n\n\n\n\nAlibi Detection Drift Features Credit: copied from the original hosted image.\n\n\n\n\nTool comparisons\nThis subsection compares MLOps monitoring landscapes and curated tool lists.\n\nState of MLOps (by me), Medium article, open-source Airtable.\nMLOps.toys found on archive — A curated list of MLOps projects by Aporia\nNeptune.AI MLOps tools landscape\nAmbiata found on archive how to choose the best MLOps tools\nLakeFS on the state of data engineering — has monitoring and observability inside\nThe NLP Pandect — MLOps for NLP\nml-ops.org\nAwesome production ML\n\n\n\n\nAwesome production ML",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>ML Model Monitoring & Alerts</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops-monitoring-and-alerts.html#deprecated-links",
+    "href": "mlops/mlops-monitoring-and-alerts.html#deprecated-links",
+    "title": "ML Model Monitoring & Alerts",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nProduction Machine Learning Monitoring: Outliers, Drift, Explainers & Statistical Performance. This address no longer opens: https://towardsdatascience.com/production-machine-learning-monitoring-outliers-drift-explainers-statistical-performance-d9b1d02ac158\nMlflow, Hyperparameterhunter,hyperopt, concept drift, unit tests. This address no longer opens: https://towardsdatascience.com/putting-ml-in-production-ii-logging-and-monitoring-algorithms-91f174044e4e\nMonitor ML features using Amazon SageMaker Feature Store and AWS Glue DataBrew. This address no longer opens: https://towardsdatascience.com/monitor-ml-features-using-amazon-sagemaker-feature-store-and-aws-glue-databrew-c530abcc479a\nfeature drifts. This address no longer opens: https://towardsdatascience.com/using-statistical-distance-metrics-for-machine-learning-observability-4c874cded78\nModel store, Feature store, evaluation store. This address no longer opens: https://towardsdatascience.com/the-only-3-ml-tools-you-need-1aa750778d33\nMonitor model performance in production. This address no longer opens: https://towardsdatascience.com/the-playbook-to-monitor-your-models-performance-in-production-ec06c1cc3245\nuse cases - i.e., how to use statistical differences/distances. This address no longer opens: https://towardsdatascience.com/using-statistical-distance-metrics-for-machine-learning-observability-4c874cded78\nSome advice on medium. This address no longer opens: https://towardsdatascience.com/concept-drift-and-model-decay-in-machine-learning-a98a809ea8d4\nWhat is concept drift and why does it go undetected. Breaking down concept drit and explaining the best methods to avoid it. This address no longer opens: https://censius.ai/blogs/what-is-concept-drift-and-why-does-it-go-undetected found on archive\nHow does data drift hamper AI performance. Understand how data drift affect peak AI performance and how you can detect it. This address no longer opens: https://censius.ai/blogs/data-drift-barrier-to-ai-performance found on archive\nby Aporia. This address no longer opens: https://aporia.com found on archive\nNeptune.AI MLOPS tools landscape. This address no longer opens: https://mlops.neptune.ai/ found on archive\nTwimlai ML AI solutions. This address no longer opens: https://twimlai.com/solutions/ found on archive\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>ML Model Monitoring & Alerts</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html",
+    "href": "mlops/full-stack-and-ops.html",
+    "title": "MLOps Tools",
+    "section": "",
+    "text": "Continuous integration\nThis section lists continuous integration services used with ML projects.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#continuous-integration",
+    "href": "mlops/full-stack-and-ops.html#continuous-integration",
+    "title": "MLOps Tools",
+    "section": "",
+    "text": "Travis\nCircle CI\nGitHub Actions\n\npoetry black pytest",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#package-repositories",
+    "href": "mlops/full-stack-and-ops.html#package-repositories",
+    "title": "MLOps Tools",
+    "section": "Package repositories",
+    "text": "Package repositories\nThis section lists public and private Python package repositories.\n\nPyPI — public\nGemfury — private",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#docker-for-data-science",
+    "href": "mlops/full-stack-and-ops.html#docker-for-data-science",
+    "title": "MLOps Tools",
+    "section": "Docker for data science",
+    "text": "Docker for data science\nThis section is Docker setup, images, Compose, and debugging notes for data science.\n\nWhat are Docker layers?\nInstall on Ubuntu\nMany Jupyter Docker images (Spark too)\nHow to run Jupyter Docker 1, 2\nTell Docker to run on a mounted disk\nDocker, Keras, k8s, Flask serving\nCompose — run multi-container applications.\nDocker Compose is simply a tool that allows you to describe a collection of multiple containers that can interact via their own network in a very straightforward way.\nDocker on Ubuntu, tutorial\nDocker for data science\nUsing VS Code to debug containers",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#kubeflow-for-data-science",
+    "href": "mlops/full-stack-and-ops.html#kubeflow-for-data-science",
+    "title": "MLOps Tools",
+    "section": "Kubeflow for data science",
+    "text": "Kubeflow for data science\nThis section is Kubeflow intros, a presentation, and end-to-end tutorials.\n\nYouTube — the easy way, intro, intro2, intro3\nReally good detailed article, for example it supports many serving options such as Seldon\npresentation\nTutorials:\n\nOfficial example\nStep by step tut\nreally detailed tut\nKF + Seldon on ec2",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#airflow",
+    "href": "mlops/full-stack-and-ops.html#airflow",
+    "title": "MLOps Tools",
+    "section": "Airflow",
+    "text": "Airflow\nThis section is Apache Airflow intros and data-science DAG tutorials.\n\nAirflow is a platform created by the community to programmatically author, schedule and monitor workflows.\nAirflow in 5 minutes by Ashish Kumar\nAirflow 2.0 tutorial by Tomasz Urbaszek\nSimple ETL by Adnilson Castro\nAirflow Scheduler & Webserver by Shritam Kumar Mund\nAirflow for DS, Dario Radečić",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#prefect",
+    "href": "mlops/full-stack-and-ops.html#prefect",
+    "title": "MLOps Tools",
+    "section": "Prefect",
+    "text": "Prefect\nThis section is Prefect as a workflow alternative, with a video on ML workflows.\n\nML workflows with Prefect",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#seldon",
+    "href": "mlops/full-stack-and-ops.html#seldon",
+    "title": "MLOps Tools",
+    "section": "Seldon",
+    "text": "Seldon\nThis section is Seldon Core and Seldon Deploy notes for Kubernetes serving.\n\nRuns in k8s\nSeldon-core vs seldon-deploy (what are the differences?)\nServing graph, recipe file\nDescriptive intro\nSales pitch intro",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#tutorials",
+    "href": "mlops/full-stack-and-ops.html#tutorials",
+    "title": "MLOps Tools",
+    "section": "Tutorials",
+    "text": "Tutorials\nThis section is end-to-end tutorials that combine Kubernetes, Seldon, and related tools.\n\nKubernetes, sklearn, s2i, GCloud, Seldon random serving for A/B testing\nPolyaxon — training, Argo package/deployment, Seldon serving",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#sentry",
+    "href": "mlops/full-stack-and-ops.html#sentry",
+    "title": "MLOps Tools",
+    "section": "Sentry",
+    "text": "Sentry\nThis section is Sentry for Python full-stack monitoring.\n\nFor Python, your code is telling you more than what your logs let on. Sentry’s full stack monitoring gives you full visibility into your code, so you can catch issues before they become downtime.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#kafka-for-data-science",
+    "href": "mlops/full-stack-and-ops.html#kafka-for-data-science",
+    "title": "MLOps Tools",
+    "section": "Kafka for data science",
+    "text": "Kafka for data science\nThis section is a Kafka primer on terminology and use cases.\n\nWhat is, terminology, use cases",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#redis-for-data-science",
+    "href": "mlops/full-stack-and-ops.html#redis-for-data-science",
+    "title": "MLOps Tools",
+    "section": "Redis for data science",
+    "text": "Redis for data science\nThis section is Redis basics, clustering, spaCy use, and a long tutorial.\n\nWhat is, vs memcached\nRedis cluster\nRedis plus spaCy\nNote: Redis is a managed dictionary; its strength lies when you have a lot of data that needs to be queried and managed and you don’t want to hard-code it, for example.\nLong tutorial",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#statsd",
+    "href": "mlops/full-stack-and-ops.html#statsd",
+    "title": "MLOps Tools",
+    "section": "Statsd",
+    "text": "Statsd\nThis section is StatsD as a statistics server with gauges, buckets, and flushing.\n\nStatistics server, with gauges/buckets and flushing/sending ability",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#fastapi",
+    "href": "mlops/full-stack-and-ops.html#fastapi",
+    "title": "MLOps Tools",
+    "section": "FastAPI",
+    "text": "FastAPI\nThis section points at FastAPI as a Flask alternative with typed parameters.\n\nFlask on steroids with variable parameters",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#visualization",
+    "href": "mlops/full-stack-and-ops.html#visualization",
+    "title": "MLOps Tools",
+    "section": "Visualization",
+    "text": "Visualization\nThis section is Plotly in Python and Jupyter Lab, plus a Venn note kept under Deprecated links.\n\nHow to use Plotly in Python\n\nPlotly for Jupyter Lab:\njupyter labextension install @jupyterlab/plotly-extension",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#serving-models",
+    "href": "mlops/full-stack-and-ops.html#serving-models",
+    "title": "MLOps Tools",
+    "section": "Serving models",
+    "text": "Serving models\nThis section is model-serving design patterns, Seldon, deep-learning-as-a-service notes, and Dapr.\n\nML system design patterns, res, git\nSeldon\nMedium on DL as a service by Nir Orman\nScaling ML on the cloud\nDapr is a portable, serverless, event-driven runtime that makes it easy for developers to build resilient, stateless and stateful microservices that run on the cloud and edge and embraces the diversity of languages and developer frameworks.\nDapr codifies the best practices for building microservice applications into open, independent, building blocks that enable you to build portable applications with the language and framework of your choice. Each building block is independent and you can use one, some, or all of them in your application.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#metaflow",
+    "href": "mlops/full-stack-and-ops.html#metaflow",
+    "title": "MLOps Tools",
+    "section": "MetaFlow",
+    "text": "MetaFlow\nThis section is Metaflow intro videos.\n\nIntro, and what is?",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/full-stack-and-ops.html#deprecated-links",
+    "href": "mlops/full-stack-and-ops.html#deprecated-links",
+    "title": "MLOps Tools",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nContainerize your ds environment using docker compose. This address no longer opens: https://towardsdatascience.com/containerize-your-whole-data-science-environment-or-anything-you-want-with-docker-compose-e962b8ce8ce5\nStep by step tut. This address no longer opens: https://codelabs.developers.google.com/codelabs/cloud-kubeflow-e2e-gis/index.html?index=..%2F..index#0 found on archive\nendtoend tut. This address no longer opens: https://journal.arrikto.com/an-end-to-end-ml-pipeline-on-prem-notebooks-kubeflow-pipelines-on-the-new-minikf-ee618b7dc7de\nreally detailed tut. This address no longer opens: https://towardsdatascience.com/how-to-create-and-deploy-a-kubeflow-machine-learning-pipeline-part-1-efea7a4b650f\nKF + Seldon on ec2. This address no longer opens: https://docs.seldon.io/projects/seldon-core/en/latest/examples/kubeflow_seldon_e2e_pipeline.html found on archive\nAirflow for DS. This address no longer opens: https://towardsdatascience.com/apache-airflow-for-data-science-how-to-write-your-first-dag-in-10-minutes-9d6e884def72\nA better airflow? This address no longer opens: http://airflow\nRedis plus spacy. This address no longer opens: https://towardsdatascience.com/spacy-redis-magic-60f25c21303d\nVenn for python. This address no longer opens: http://ow-to-create-and-customize-venn-diagrams-in-python-263555527305\nMedium on DL as a service by Nir Orman. This address no longer opens: https://towardsdatascience.com/serving-deep-learning-algorithms-as-a-service-6aa610368fde\nScaling ML on the cloud. This address no longer opens: https://towardsdatascience.com/scalable-efficient-big-data-analytics-machine-learning-pipeline-architecture-on-cloud-4d59efc092b5\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>MLOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops-deployment.html",
+    "href": "mlops/mlops-deployment.html",
+    "title": "MLOps Deployment",
+    "section": "",
+    "text": "Lightning\nThis section is Lightning, a framework for training and deploying PyTorch models.\nLightning: a framework to train and deploy PyTorch models. Focus on the science, not the engineering.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>MLOps Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops-deployment.html#lightning",
+    "href": "mlops/mlops-deployment.html#lightning",
+    "title": "MLOps Deployment",
+    "section": "",
+    "text": "Lightning Apps: a framework to build composable, reactive ML workflows. Bye YAML and Kubernetes, hello Python.\nExamples found on archive\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>MLOps Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/feature-stores-and-feature-pipelines.html",
+    "href": "mlops/feature-stores-and-feature-pipelines.html",
+    "title": "Feature Stores & Feature Pipelines",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart I · MLOps\n\n\nChapter 10 of 14\n\n\n\n\n10\n\n\nFeature Stores & Feature Pipelines\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page points at a deep dive on feature pipelines and feature stores.\n\nFeature store and feature pipelines, Assaf Pinhasi.\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Feature Stores & Feature Pipelines</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/model-formats.html",
+    "href": "mlops/model-formats.html",
+    "title": "Model Formats",
+    "section": "",
+    "text": "PMML\nStop using pickle, use JSON or PMML.\nThis section is PMML, an XML description of a model that other applications can read.\nPMML: an XML file that describes a machine learning model that is transferable between applications.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Model Formats</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/model-formats.html#pmml",
+    "href": "mlops/model-formats.html#pmml",
+    "title": "Model Formats",
+    "section": "",
+    "text": "PMML uses XML to represent mining models.\nThe structure of the models is described by an XML Schema.\nOne or more mining models can be contained in a PMML document.\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Model Formats</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/ai-as-data.html",
+    "href": "mlops/ai-as-data.html",
+    "title": "AI As Data",
+    "section": "",
+    "text": "Deprecated links",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>AI As Data</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/ai-as-data.html#deprecated-links",
+    "href": "mlops/ai-as-data.html#deprecated-links",
+    "title": "AI As Data",
+    "section": "",
+    "text": "Warning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nMedium article. This address no longer opens: https://towardsdatascience.com/introduction-to-ai-tables-a719251e1a58\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>AI As Data</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/mlops-interview-questions.html",
+    "href": "mlops/mlops-interview-questions.html",
+    "title": "MLOps Interview Questions",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart I · MLOps\n\n\nChapter 13 of 14\n\n\n\n\n13\n\n\nMLOps Interview Questions\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is a list of MLOps interview questions, mock interviews, and tips.\n\n\n10 questions by 360digitmg\n15 questions by Analytics Vidhya\n15 questions by Hashdork\nMock interview (YouTube)\nMLOps at scale\n(good) MLOps tips\nInterview questions\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>MLOps Interview Questions</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/ml-architecture.html",
+    "href": "mlops/ml-architecture.html",
+    "title": "ML Architecture",
+    "section": "",
+    "text": "Deprecated links",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>ML Architecture</span>"
+    ]
+  },
+  {
+    "objectID": "mlops/ml-architecture.html#deprecated-links",
+    "href": "mlops/ml-architecture.html#deprecated-links",
+    "title": "ML Architecture",
+    "section": "",
+    "text": "Warning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nNo Ops ML Article - by Jacopo Tagliabue. This address no longer opens: https://towardsdatascience.com/noops-machine-learning-3893a42e32a4\nArticle - by Jacopo Tagliabue, speaks about DBT, Snowflake, S3, Comet, Sagemaker. This address no longer opens: https://towardsdatascience.com/the-post-modern-stack-993ec3b044c1\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "MLOps",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>ML Architecture</span>"
+    ]
+  },
+  {
+    "objectID": "parts/dataops.html",
+    "href": "parts/dataops.html",
+    "title": "DataOps",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\nPart II of VI\n\n\nII\n\n\n\nPart two\n\n\nDataOps\n\n\n\n\n\n\n\n\nIn this part\n\n\n24 chapters\n\nStart Part II →\n\n\n01SQL\n02Tools\n03Databases\n04Database Modeling\n05Data Analytics\n06Data Engineering\n07Data Pipelines\n08Data Strategy\n09Data Vision\n10Data Teams\n11Data Catalogs\n12Data Governance\n13Data Quality\n14Data Observability\n15Data Program Management\n16Data KPIs\n17Data Mesh\n18Data Contract\n19Data Product\n20Data Engineering Questions & Training\n21Data Patterns\n22Data Architecture\n23Data Platforms\n24Data Lineage\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps"
+    ]
+  },
+  {
+    "objectID": "dataops/sql.html",
+    "href": "dataops/sql.html",
+    "title": "SQL",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart II · DataOps\n\n\nChapter 1 of 24\n\n\n\n\n01\n\n\nSQL\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is a short SQL reference: the command groups, keys, indexes, and how sharding differs from partitioning.\n\n\n(very good) DDL, DQL, DML, DCL and TCL, by GeeksforGeeks\n\nDDL, Data Definition Language: create, drop, alter, truncate.\nDQL, Data Query Language: select.\nDML, Data Manipulation Language: update, insert, delete, lock.\nDCL, Data Control Language: grant, revoke.\nTCL, Transaction Control Language: commit, rollback, savepoint, set transaction.\n\nIntroduction, index, keys, joins, aliases, and so on, newer\nSQL cheat sheet\nPrimary key\nForeign key, a key constraint that is included in the primary key’s allowed values\nIndex, that is, a book index for fast reading\nSharding vs partitioning\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>SQL</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/tools.html",
+    "href": "dataops/tools.html",
+    "title": "Tools",
+    "section": "",
+    "text": "Deprecated links",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Tools</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/tools.html#deprecated-links",
+    "href": "dataops/tools.html#deprecated-links",
+    "title": "Tools",
+    "section": "",
+    "text": "Warning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nGenerate complete, accurate and well-structured event data. This address no longer opens: https://web.archive.org/web/20220601204852/https://snowplowanalytics.com/web-and-mobile-data/ (deprecated, found on archive)\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Tools</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/lakes-and-warehouses.html",
+    "href": "dataops/lakes-and-warehouses.html",
+    "title": "Databases",
+    "section": "",
+    "text": "Lakes and warehouses\nThis section introduces data warehouses, lakehouses, Snowflake, data marts, and data lakes.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Databases</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/lakes-and-warehouses.html#lakes-and-warehouses",
+    "href": "dataops/lakes-and-warehouses.html#lakes-and-warehouses",
+    "title": "Databases",
+    "section": "",
+    "text": "What is a DWH? a comprehensive guide\nDataLakeHouse — Firebolt comparison with Snowflake vs Databricks.\n\nDelta Lake is a data lake that can store raw unstructured, semi-structured, and structured data. When combined with Delta Engine it becomes a data lakehouse.\n\nWhat is SnowFlake, 2 — Snowflake decouples the storage and compute functions, which means organizations that have high storage demands but less need for CPU cycles, or vice versa, don’t have to pay for an integrated bundle that requires them to pay for both. Users can scale up or down as needed and pay for only the resources they use.\n\nget started with SF\n\nData mart\n\ntalend on data marts + 3 types (dependent, independent, hybrid)\n(good) netsuite on data marts — the three types above, plus structures (star, snowflake, denormalized) and comparisons\nbasic intro\n\nData lake\n\nmonitoring health status at scale using Great Expectations and Spark",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Databases</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/lakes-and-warehouses.html#comparisons",
+    "href": "dataops/lakes-and-warehouses.html#comparisons",
+    "title": "Databases",
+    "section": "Comparisons",
+    "text": "Comparisons\nThis section compares lakes, warehouses, and major warehouse engines.\n\nData Lake vs Data Warehouse\n\n\n\n\nData Lake vs Data Warehouse\n\n\n\nTop 5 differences between DL and DWH\nAmazon on DL vs DWH\n\n\n\n\nAmazon on DL vs DWH\n\n\n\nSnowflake vs Delta Lake vs Fire Bolt\n\n\nDatabricks Delta Lake and Delta Engine is a lakehouse. You choose it as a data lake, and for data lakehouse-based workloads including ELT for data warehouses, data science and machine learning, even static reporting and dashboards if you don’t mind the performance difference and don’t have a data warehouse.\nMost companies still choose a data warehouse like Snowflake, BigQuery, Redshift or Firebolt for general-purpose analytics over a data lakehouse like Delta Lake and Delta Engine because they need performance.\nBut it doesn’t matter. You need more than one engine. Don’t fight it. You will end up with multiple engines for very good reasons. It’s just a matter of when.\n\n\nSnowflake vs Amazon Redshift\nSnowflake Intro and demo\nThe three pillars - snowflake\nSnowflake vs redshift on medium\nSF vs RS\nRS vs BQ\nSF vs BQ",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Databases</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/lakes-and-warehouses.html#data-lake-table-formats",
+    "href": "dataops/lakes-and-warehouses.html#data-lake-table-formats",
+    "title": "Databases",
+    "section": "Data lake table formats",
+    "text": "Data lake table formats\nThis section covers open table formats used on data lakes.\n\nApache Iceberg\nThis subsection lists introductions, benchmarks, and migration notes for Apache Iceberg.\n\nA short Intro\nA Primer\nBenchmarking Delta vs Iceberg vs Hudi\nHow we migrated our production data lake to iceberg\nHow we reduced our cost by 90%\nTop 5 Features\n\n\n\nDatabricks Delta Lake\nThis subsection points at integrating Delta Lake with other platforms.\n\nintegrating delta lake into other platforms",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Databases</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/lakes-and-warehouses.html#snowflake",
+    "href": "dataops/lakes-and-warehouses.html#snowflake",
+    "title": "Databases",
+    "section": "Snowflake",
+    "text": "Snowflake\nThis section lists Snowflake guides, tasks, and cost notes.\n\n(good) Guides\ngetting started with SF tasks — SQL or procedures, schedules, B-tree tasks.\ncost",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Databases</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/lakes-and-warehouses.html#feature-engineering",
+    "href": "dataops/lakes-and-warehouses.html#feature-engineering",
+    "title": "Databases",
+    "section": "Feature engineering",
+    "text": "Feature engineering\nThis section points at feature engineering in Snowflake.\n\nFeature engineering in snowflake",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Databases</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/lakes-and-warehouses.html#clickhouse",
+    "href": "dataops/lakes-and-warehouses.html#clickhouse",
+    "title": "Databases",
+    "section": "ClickHouse",
+    "text": "ClickHouse\nThis section points at ClickHouse as an open source database for real-time apps and analytics.\n\nopen source database for real time apps and analytics — think Snowflake open source.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Databases</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/lakes-and-warehouses.html#vector-databases",
+    "href": "dataops/lakes-and-warehouses.html#vector-databases",
+    "title": "Databases",
+    "section": "Vector databases",
+    "text": "Vector databases\nThis section lists a Gartner note and Chroma for embeddings.\n\nGartner — Innovation Insight: Vector Databases\nChroma — AI native open source embedding database, github",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Databases</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/lakes-and-warehouses.html#use-cases",
+    "href": "dataops/lakes-and-warehouses.html#use-cases",
+    "title": "Databases",
+    "section": "Use cases",
+    "text": "Use cases\nThis section points at one architecture talk that uses these systems.\n\nHunters on their architecture, Airflow, Snowflake, Snowpipe, Flink, RocksDB, cluster optimization during ingestion, monitoring metrics, cost.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Databases</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/lakes-and-warehouses.html#deprecated-links",
+    "href": "dataops/lakes-and-warehouses.html#deprecated-links",
+    "title": "Databases",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\n\nThis address no longer opens: https://www.slalom.com/insights/snowflake-implementation-success found on archive\n\nmonitoring health status at scale. This address no longer opens: https://towardsdatascience.com/how-to-monitor-data-lake-health-status-at-scale-d0eb058c85aa\nThe three pillars - snowflake. This address no longer opens: https://towardsdatascience.com/why-you-need-to-know-snowflake-as-a-data-scientist-d4e5a87c2f3d\nSnowflake vs redshift on medium. This address no longer opens: https://towardsdatascience.com/redshift-or-snowflake-e0e3ea427dbc\nFeature engineering in snowflake. This address no longer opens: https://towardsdatascience.com/feature-engineering-in-snowflake-1730a1b84e5b\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Databases</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/database-architecture-and-modeling.html",
+    "href": "dataops/database-architecture-and-modeling.html",
+    "title": "Database Modeling",
+    "section": "",
+    "text": "Data Warehouse\nThis section points at a guide from strategy to implementation for data warehouses.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Database Modeling</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/database-architecture-and-modeling.html#data-warehouse",
+    "href": "dataops/database-architecture-and-modeling.html#data-warehouse",
+    "title": "Database Modeling",
+    "section": "",
+    "text": "(good) a guide from strategy to implementation",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Database Modeling</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/database-architecture-and-modeling.html#data-vault-modeling",
+    "href": "dataops/database-architecture-and-modeling.html#data-vault-modeling",
+    "title": "Database Modeling",
+    "section": "Data Vault Modeling",
+    "text": "Data Vault Modeling\nThis section defines data vault modeling and how hubs, links, and satellites fit a lakehouse.\n\nData vault modeling is a database modeling method that is designed to provide long-term historical storage of data coming in from multiple operational systems. It is also a method of looking at historical data that deals with issues such as auditing, tracing of data, loading speed and resilience to change as well as emphasizing the need to trace where all the data in the database came from. This means that every row in a data vault must be accompanied by record source and load date attributes, enabling an auditor to trace values back to the source. It was developed by Daniel (Dan) Linstedt in 2000. — Wikipedia\nIt is a design pattern to build a DWH for enterprise analytics. It has hubs (core business concepts), links (relationships between hubs), and satellites that store info about these two. Good for the lakehouse paradigm. link has a good image. — Databricks",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Database Modeling</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/database-architecture-and-modeling.html#data-fabric",
+    "href": "dataops/database-architecture-and-modeling.html#data-fabric",
+    "title": "Database Modeling",
+    "section": "Data Fabric",
+    "text": "Data Fabric\nThis section defines data fabric and points at NetApp, IBM, Gartner, and mesh-vs-fabric comparisons.\n\nData Fabric is a data architecture that follows a set of steps that determine its flow. The first step takes data through an integration phase. In the integration phase, data is ingested and then cleaned, transformed and loaded into storage. Then, there is the data quality phase where quality assessment is performed on the stored data. This data is then made available for different use cases through a combination of a data lake and a data warehouse. Typical use cases are BI, analytics and machine learning. Data governance policies are defined for the ingested data and a data catalog is used for discoverability — by Preeti Hemant.\n(short) Netapp\n(good) IBM — Data Management layer, Data Ingestion Layer, Data Processing, Data Orchestration, Data Discovery, Data Access.\n(good) Gartner — the pillars of data fabric\ntalend (deprecated, found on archive)\n(good but lengthy) spiceworks (deprecated, found on archive) — architectural components, best practices\n(good) k2view — has a great figure of integration, storage, catalog, cleansing and masking, transformation and enrichment, governance, web services.\n(good) tibco — application and services, dev and integration, security, storage management, transport, endpoints.\nmesh vs fabric",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Database Modeling</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/database-architecture-and-modeling.html#data-virtualization",
+    "href": "dataops/database-architecture-and-modeling.html#data-virtualization",
+    "title": "Database Modeling",
+    "section": "Data virtualization",
+    "text": "Data virtualization\nThis section points at a single view of data without moving it.\n\ndata virtualization — single view without movement of data.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Database Modeling</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/database-architecture-and-modeling.html#tools-for-deploying-data-models",
+    "href": "dataops/database-architecture-and-modeling.html#tools-for-deploying-data-models",
+    "title": "Database Modeling",
+    "section": "Tools for deploying data models",
+    "text": "Tools for deploying data models\nThis section points at tools for deploying data models in production.\n\ntools for deploying data models in prod\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Database Modeling</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-analytics.html",
+    "href": "dataops/data-analytics.html",
+    "title": "Data Analytics",
+    "section": "",
+    "text": "Course\nThis section is a playlist-style path from intro through Excel, BI tools, SQL, Python, and Pandas.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Data Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-analytics.html#course",
+    "href": "dataops/data-analytics.html#course",
+    "title": "Data Analytics",
+    "section": "",
+    "text": "What Is Data Analytics? - An Introduction (Full Guide)\nIntro FREE Data Analyst Bootcamp!!\nHow How to Become a Data Analyst in 2023 (Completely FREE!)\nExcel 21-27 Pivot Tables in Excel | Excel Tutorials for Beginners\nPowerBI 33-41 How to Install Power BI | Building First Visualization | Microsoft Power BI for Beginners\nTableau 23-31 Tableau Training For Beginners | Tableau Tutorial | Tableau Tutorial For Beginners | Simplilearn\nSQL 3-20 Installing MySQL and Creating Databases | MySQL for Beginners\nSQL questions Solving Easy SQL Interview Questions on Analyst Builder\nPython 42-56 Installing Jupyter Notebooks/Anaconda | Python for Beginners\nPandas 57-64 Reading in Files in Pandas | Python Pandas Tutorials\nCourse Data Analysis with Python Course - Numpy, Pandas, Data Visualization\nNot sure if needed Data Analytics Full Course In 5 Hours | Data Analytics For Beginners | Data Analytics | Simplilearn\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Data Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering.html",
+    "href": "dataops/data-engineering.html",
+    "title": "Data Engineering",
+    "section": "",
+    "text": "Cap theorem\nThis subsection points at CAP theorem notes and how the rules have changed.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Data Engineering</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering.html#deprecated-links",
+    "href": "dataops/data-engineering.html#deprecated-links",
+    "title": "Data Engineering",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nCap theorem. This address no longer opens: https://towardsdatascience.com/cap-theorem-and-distributed-database-management-systems-5c2be977950e\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Data Engineering</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-pipelines.html",
+    "href": "dataops/data-pipelines.html",
+    "title": "Data Pipelines",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart II · DataOps\n\n\nChapter 7 of 24\n\n\n\n\n07\n\n\nData Pipelines\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page lists integration tools, ETL vs ELT notes, orchestrators, and pipeline platforms.\n\n\nDecision guide for data integration tools\nETL vs ELT, 2\nWhat is reverse ETL (ELT)?\nAirbyte — open-source ELT data integration for modern data teams\nStitch vs Airflow vs Rivery\nRivery\nFivetran\n\nOperators for AirFlow\n\nAstronomer AirFlow as an orchestrator scheduler for FT, AB, etc\nThe 7 Principles of reliable data pipelines — Bigeye Medium article\nHevo — Hevo is a Fully Automated, No-code Data Pipeline Platform that supports 150+ ready-to-use integrations across Databases, SaaS Applications, Cloud Storage, SDKs, and Streaming Services.\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Data Pipelines</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-strategy.html",
+    "href": "dataops/data-strategy.html",
+    "title": "Data Strategy",
+    "section": "",
+    "text": "Deprecated links",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Data Strategy</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-strategy.html#deprecated-links",
+    "href": "dataops/data-strategy.html#deprecated-links",
+    "title": "Data Strategy",
+    "section": "",
+    "text": "Warning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\n(excellent) how to get started. This address no longer opens: https://towardsdatascience.com/data-strategy-716059d5c066\n(very good) research data strategy - for research orgs. This address no longer opens: https://towardsdatascience.com/research-data-strategy-2fd447f83719\nhow to create a data strategy for your org. This address no longer opens: https://towardsdatascience.com/how-to-create-a-data-strategy-for-your-organization-e0493110b2e7\nhow to create a perfect data strategy. This address no longer opens: https://towardsdatascience.com/how-to-create-a-perfect-data-strategy-7e8fd9bbfad0\na step by step guide. This address no longer opens: https://towardsdatascience.com/data-strategy-a-step-by-step-guide-91529a75c72b\nBecome Data-Driven or Perish: Why your company needs a Data Strategy and not just more Data People. This address no longer opens: https://towardsdatascience.com/become-data-driven-or-perish-why-your-company-needs-a-data-strategy-and-not-just-more-data-people-aa5d435c2f9\ncreate a data strategy. This address no longer opens: https://towardsdatascience.com/data-strategy-make-data-count-fa42b42d409\nhow to create a successful data strategy. This address no longer opens: https://towardsdatascience.com/how-to-create-a-successful-data-strategy-1293bacf463c\nDefinition taken from DAMA. This address no longer opens: https://www.cleverrepublic.com/what-is/data-strategy/ found on archive\nwhat is data management. This address no longer opens: https://www.cleverrepublic.com/what-is/data-management/ found on archive\nData Strategy: Good Data vs. Bad Data. This address no longer opens: https://towardsdatascience.com/data-strategy-good-data-vs-bad-data-d40f85d7ba4e\nfrom a product POV. This address no longer opens: https://towardsdatascience.com/connect-the-dots-in-data-strategy-56f65a1e63a5\nData Advantage Matrix. This address no longer opens: https://towardsdatascience.com/data-advantage-matrix-a-new-way-to-think-about-data-strategy-4178cd2f520a\nhow to get started. This address no longer opens: https://towardsdatascience.com/data-strategy-716059d5c066\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Data Strategy</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-vision.html",
+    "href": "dataops/data-vision.html",
+    "title": "Data Vision",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart II · DataOps\n\n\nChapter 9 of 24\n\n\n\n\n09\n\n\nData Vision\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page points at a vision for a data team.\n\nVision for a data team\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>Data Vision</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-teams.html",
+    "href": "dataops/data-teams.html",
+    "title": "Data Teams",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart II · DataOps\n\n\nChapter 10 of 24\n\n\n\n\n10\n\n\nData Teams\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page points at how to build an analytics team.\n\nHow to build an effective analytics team\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Data Teams</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-catalogs.html",
+    "href": "dataops/data-catalogs.html",
+    "title": "Data Catalogs",
+    "section": "",
+    "text": "Tools\nThis section is the catalog product named here, and a definition of a data catalog.\nAlation",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Data Catalogs</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-catalogs.html#tools",
+    "href": "dataops/data-catalogs.html#tools",
+    "title": "Data Catalogs",
+    "section": "",
+    "text": "A data catalog is a collection of metadata, combined with data management and search tools, that helps analysts and other data users to find the data that they need, serves as an inventory of available data, and provides information to evaluate fitness of data for intended uses.\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Data Catalogs</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-governance.html",
+    "href": "dataops/data-governance.html",
+    "title": "Data Governance",
+    "section": "",
+    "text": "Deprecated links",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Data Governance</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-governance.html#deprecated-links",
+    "href": "dataops/data-governance.html#deprecated-links",
+    "title": "Data Governance",
+    "section": "",
+    "text": "Warning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nDAMA. This address no longer opens: https://www.dama.org/cpages/dmbok-2-image-download found on archive\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Data Governance</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-quality.html",
+    "href": "dataops/data-quality.html",
+    "title": "Data Quality",
+    "section": "",
+    "text": "DBT\nThis section lists dbt built-in tests, expectations, custom tests, and Jinja for templates.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>Data Quality</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-quality.html#dbt",
+    "href": "dataops/data-quality.html#dbt",
+    "title": "Data Quality",
+    "section": "",
+    "text": "DBT builtin tests\nDBT expectations\nDBT custom generic tests\nJinja (used for DBT templates)\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>Data Quality</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-observability.html",
+    "href": "dataops/data-observability.html",
+    "title": "Data Observability",
+    "section": "",
+    "text": "Tools\nThis section lists Monte Carlo, BigEye, Databand, and DQOps.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Data Observability</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-observability.html#tools",
+    "href": "dataops/data-observability.html#tools",
+    "title": "Data Observability",
+    "section": "",
+    "text": "Monte Carlo\nBigEye\nDataband\n\nWhat is data observability and what is the DataOps cycle:\n\n\n\nThe DataOps cycle outlines the fundamental activities needed to improve how data is managed within the DataOps workflow. This cycle consists of three distinct stages: Detection, Awareness, and Iteration.\n\n\n\n\nThe DataOps cycle\n\n\n\nDQOps",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Data Observability</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-observability.html#deprecated-links",
+    "href": "dataops/data-observability.html#deprecated-links",
+    "title": "Data Observability",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nDataband. This address no longer opens: https://databand.ai found on archive\nWhat is data observability and what is the dataOps cycle. This address no longer opens: https://databand.ai/data-observability/ found on archive\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Data Observability</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-program-management.html",
+    "href": "dataops/data-program-management.html",
+    "title": "Data Program Management",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart II · DataOps\n\n\nChapter 15 of 24\n\n\n\n\n15\n\n\nData Program Management\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page points at definitions and role notes for data program management.\n\n\nWhat is a data program management? and a manager. by Dennis D McDonald.\n\nhttp://www.ddmcd.com/dpm\n\nhttps://rebelsguidetopm.com/what-is-a-program-manager/#What_is_a_program\nhttps://www.velvetjobs.com/job-descriptions/data-program-manager\nhttps://rebelsguidetopm.com/what-is-a-program-manager/\nhttps://www.linkedin.com/pulse/how-become-data-program-manager-krishna-mohan-kaluri/\nprogram manager responsibilities\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Data Program Management</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-kpis.html",
+    "href": "dataops/data-kpis.html",
+    "title": "Data KPIs",
+    "section": "",
+    "text": "Deprecated links",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Data KPIs</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-kpis.html#deprecated-links",
+    "href": "dataops/data-kpis.html#deprecated-links",
+    "title": "Data KPIs",
+    "section": "",
+    "text": "Warning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nMeasuring ROI of data and analytics. This address no longer opens: https://santiagotacoronte.com/5-ways-to-measure-the-roi-of-data-analytics-the-simple-way-a61790eff7d1\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Data KPIs</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-mesh.html",
+    "href": "dataops/data-mesh.html",
+    "title": "Data Mesh",
+    "section": "",
+    "text": "Deprecated links",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>Data Mesh</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-mesh.html#deprecated-links",
+    "href": "dataops/data-mesh.html#deprecated-links",
+    "title": "Data Mesh",
+    "section": "",
+    "text": "Warning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\n(good) mesh topologies - by Piethein Strengholt. This address no longer opens: https://towardsdatascience.com/data-mesh-topologies-and-domain-granularity-65290a4ebb90\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>Data Mesh</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-contract.html",
+    "href": "dataops/data-contract.html",
+    "title": "Data Contract",
+    "section": "",
+    "text": "Implementation\nThis section covers JSON Schema, protobuf, gRPC, and schema registries for managing contracts.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Data Contract</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-contract.html#implementation",
+    "href": "dataops/data-contract.html#implementation",
+    "title": "Data Contract",
+    "section": "",
+    "text": "JSON Schema is a vocabulary that allows you to annotate and validate JSON documents, example.\nprotobuf & gRPC\n\nProtobuf on git, google dev (deprecated, found on archive)\nwhat is gRPC?\nwhat are proto buffers, what do they solve and what are the benefits?\ngRPC — a basic pythonic tutorial\nProtobuf — a pythonic tutorial\n(good) Intro to gRPC & Protobuf by Trevor Kendrick\n(good) What are Protocol Buffers and why they are widely used? by Dineshchandgr\nUnderstanding protobufs by Daniel Padua Ferreira\n\n\n\nProtocol Buffers (protobuf) is a method of serializing structured data which is particulary useful to communication between services or storing data. It was designed by Google early 2001 (but only publicly released in 2008) to be smaller and faster than XML. Protobuf messages are serialized into a binary wire format which is very compact and boosts performance.\n\n\nprotobuf what and why? by Swaminathan Muthuveerappan\noff topic — how to choose between grpc, graphql, rest\nManaging proto files and other schema types such as avro or json schema can be done in kafka’s schema registry.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Data Contract</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-contract.html#deprecated-links",
+    "href": "dataops/data-contract.html#deprecated-links",
+    "title": "Data Contract",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\n(good) contracts, robustness in datamesh (but not only). This address no longer opens: https://towardsdatascience.com/data-contracts-ensure-robustness-in-your-data-mesh-architecture-69a3c38f07db\n(good) from zero to hero. This address no longer opens: https://towardsdatascience.com/data-contracts-from-zero-to-hero-343717ac4d5e\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Data Contract</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-product.html",
+    "href": "dataops/data-product.html",
+    "title": "Data Product",
+    "section": "",
+    "text": "Deprecated links",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Data Product</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-product.html#deprecated-links",
+    "href": "dataops/data-product.html#deprecated-links",
+    "title": "Data Product",
+    "section": "",
+    "text": "Warning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nbuild a data platform as a product. This address no longer opens: https://productcoalition.com/how-to-design-and-build-a-data-platform-as-a-product-d22329ff5a3f found on archive\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Data Product</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html",
+    "href": "dataops/data-engineering-questions-and-training.html",
+    "title": "Data Engineering Questions & Training",
+    "section": "",
+    "text": "General\nThis section lists general interview questions about scale, collaboration, ETL performance, and related topics.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#general",
+    "href": "dataops/data-engineering-questions-and-training.html#general",
+    "title": "Data Engineering Questions & Training",
+    "section": "",
+    "text": "What scales of data have you worked with in the past?\nHow do you generally work with the departments that make use of your data?\nTell me about a time you had performance issues with an ETL. How did you identify this as a performance issue and how did you fix it?\nDescribe a time when you found a new use case for an existing database.\nDescribe the most challenging project you’ve worked on. What was your role?\nThink back to a project you’re proud of. What was it that gave you that sense of pride and accomplishment?\nWhat do you consider to be one of the biggest mistakes you’ve ever made in your previous job?\nExplain the differences between stream processing and data processing, with one caveat: pretend that I’m not familiar with data at all.\nWhat are the considerations when choosing methods of ingesting data to BigQuery?\nHave you worked with data science teams? What were your responsibilities?\nWhat are the considerations of choosing Spark vs BigQuery?\nWhat are the differences between ETL and ELT? 1, 2\n\n\n\n\nETL and ELT Credit: guru99/david taylor\n\n\n\n\n\nETL and ELT\n\n\n\n\n\nETL and ELT Credit: mark smallcombe",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#cap-theorem",
+    "href": "dataops/data-engineering-questions-and-training.html#cap-theorem",
+    "title": "Data Engineering Questions & Training",
+    "section": "CAP Theorem",
+    "text": "CAP Theorem\nThis section lists CAP theorem interview questions and related diagrams.\n\nWhat Is CAP Theorem?\nCan you ‘get around’ or ‘beat’ the CAP Theorem?\nName some types of Consistency patterns\nWhat Do You Mean By High Availability (HA)?\nWhat are A and P in CAP and the difference between them?\nWhat does the CAP Theorem actually say?\nHow it affects real world application (latency is availability in real world)\nAnother great resource for CAP questions\n\n\n\n\nCAP Theorem\n\n\n\n\n\nCAP Theorem\n\n\n\n\n\nCAP Theorem\n\n\n\n\n\nCAP Theorem\n\n\n\n\n\nCAP Theorem",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#nosql-vs-relational",
+    "href": "dataops/data-engineering-questions-and-training.html#nosql-vs-relational",
+    "title": "Data Engineering Questions & Training",
+    "section": "NoSQL vs relational",
+    "text": "NoSQL vs relational\nThis section asks when to choose NoSQL over a relational database and the reverse.\nExplain the difference and the reason to choose using NoSQL {mongoDB | DynamoDB | .. } over Relational database {Postgress |MySQL} and vice versa. Give an example for a project where you had to make this choice, and walk through your reasoning.\n(This question can be modified for the relevant technologies.)",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#streaming-vs-batch",
+    "href": "dataops/data-engineering-questions-and-training.html#streaming-vs-batch",
+    "title": "Data Engineering Questions & Training",
+    "section": "Streaming vs Batch",
+    "text": "Streaming vs Batch\nThis section asks when to choose streaming over batch and the reverse.\nExplain the difference and the reason to choose using Streaming over Batch and vice versa. Give an example for a project where you had to make this choice, and walk through your reasoning.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#job-vs-service",
+    "href": "dataops/data-engineering-questions-and-training.html#job-vs-service",
+    "title": "Data Engineering Questions & Training",
+    "section": "Job vs Service",
+    "text": "Job vs Service\nThis section asks when to choose a job over a service in ML pipelines.\nExplain the difference and the reason to choose using Job over Service and vice versa. Give an example for a project where you had to make this choice, in the context of ML pipelines and walk through your reasoning.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#athena",
+    "href": "dataops/data-engineering-questions-and-training.html#athena",
+    "title": "Data Engineering Questions & Training",
+    "section": "Athena",
+    "text": "Athena\nThis section lists Athena engine, cost, and performance-tuning questions.\n\nWhat is the engine behind Athena\nHow is Presto different from Spark? How does it affect your query planning?\nPerformance tuning — Top 10: partitioning, bucketing, compression, optimize file sizes, optimize columnar data store generation, query tuning, optimize order by, optimize group by, use approx functions, column selection. What are the tradeoffs (time vs cost)?\nWhat is the cost composed of?\nHow can you calculate cost?\nHow can you optimize your queries (partitions, join order, limit tricks, etc)\nWhat options do you have to limit the cost of Athena?\nWhen would you use Athena vs Spark",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#spark",
+    "href": "dataops/data-engineering-questions-and-training.html#spark",
+    "title": "Data Engineering Questions & Training",
+    "section": "Spark",
+    "text": "Spark\nThis section lists Spark join strategies, DataFrame vs Dataset, and AQE notes.\n\nSeveral spark articles that can be used as candidate questions by sivaprasad mandapati.\nJoin strategies #1, Join strategies #2 — how? Pros and cons. (broadcast hash, shuffle hash, shuffle sort merge, cartesian).\nWhat’s the difference between a data frame and a dataset?\nSort merge vs broadcast\n\nbroadcast join is 4 times faster if one of the table is small and enough to fit in memory\nIs broadcasting always a good solution? Absolutely no. If you are joining two data sets both are very large broadcasting any table would kill your spark cluster and fails your job.\n\nShuffle & AQE\n\nAdaptive Query Execution (AQE) is an optimization technique in Spark SQL that makes use of the runtime statistics to choose the most efficient query execution plan.\nDynamically coalescing shuffle partitions\nDynamically switching join strategies\nDynamically optimizing skew joins",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#bigquery",
+    "href": "dataops/data-engineering-questions-and-training.html#bigquery",
+    "title": "Data Engineering Questions & Training",
+    "section": "BigQuery",
+    "text": "BigQuery\nThis section lists BigQuery cost, partitions, clustering, and access questions.\n\nWhat is the difference in the implementation between partitions and clustering in BQ?\nWhat ways do you know to reduce query cost in BigQuery?\nWhat is the BigQuery cost composed of? How can you reduce storage cost?\nDid you ever encounter a memory error when running BigQuery? Why does it happen and how is it related to the Dremel implementations\nHow can you control the access to sensitive data in BigQuery?\nWhat options do you have to limit the cost of BigQuery?\nWhen using BigQuery ML to train TF models — what happens in the background?",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#airflow",
+    "href": "dataops/data-engineering-questions-and-training.html#airflow",
+    "title": "Data Engineering Questions & Training",
+    "section": "Airflow",
+    "text": "Airflow\nThis section lists Airflow basics and using it with Spark.\n\nWhat is Airflow?\nHow do you transfer information between tasks in Airflow?\nPlease give me a real-world example of using Spark and Airflow together",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#data-validation",
+    "href": "dataops/data-engineering-questions-and-training.html#data-validation",
+    "title": "Data Engineering Questions & Training",
+    "section": "Data Validation",
+    "text": "Data Validation\nThis section lists ways to protect against bad data and related tools.\n\nHow can you protect yourself from bad data? Data validation, TDDA, monitoring.\nTools:\n\nType validation: typeguard\nData validation pydantic\nTest driven: tdda\nData quality: great expectations\nSaas: SuperConductive by GE",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#file-formats",
+    "href": "dataops/data-engineering-questions-and-training.html#file-formats",
+    "title": "Data Engineering Questions & Training",
+    "section": "File formats",
+    "text": "File formats\nThis section covers Parquet, Spark, and lake table formats such as Hudi, Delta, and Iceberg.\n\nCan you explain the parquet file format?\nHow is this leveraged by Spark? https://databricks.com/session/spark-parquet-in-depth (deprecated, found on archive)\nWhat are the shortcomings of parquet and how is it solved by file formats like hudi, delta, iceberg? https://lakefs.io/hudi-iceberg-and-delta-lake-data-lake-table-formats-compared/",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#aws-glue-databrew-vs-data-wrangler",
+    "href": "dataops/data-engineering-questions-and-training.html#aws-glue-databrew-vs-data-wrangler",
+    "title": "Data Engineering Questions & Training",
+    "section": "AWS Glue DataBrew vs Data Wrangler",
+    "text": "AWS Glue DataBrew vs Data Wrangler\nThis section points at Julien Simon on AWS Glue DataBrew vs Data Wrangler.\nJulien simon on AWS glue data brew vs data wrangler",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#cdc",
+    "href": "dataops/data-engineering-questions-and-training.html#cdc",
+    "title": "Data Engineering Questions & Training",
+    "section": "CDC",
+    "text": "CDC\nThis section defines change data capture and why you need it.\nWhat is a CDC and why do you need it, or how do you use it? (deprecated, found on archive) — Change data capture (CDC) is the process of recognising when data has been changed in a source system so a downstream process or system can action. A common use case is to reflect (replication) the change in a different target system so that the data in the systems stay in sync.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#outage-handling",
+    "href": "dataops/data-engineering-questions-and-training.html#outage-handling",
+    "title": "Data Engineering Questions & Training",
+    "section": "Outage handling",
+    "text": "Outage handling\nThis section asks about stream-based vs worker-based recovery from outage.\nOutage handling and the differences between stream-based processing vs concurrent isolated worker-based processing using\nQ: you have a real time stream — what is better? A stream-based processing system, or a worker-based, that can be triggered on different time ranges, in the context of recovery from outage.\n\n\n\nOutage handling Credit: nielsen Ilai Malka",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#system-design",
+    "href": "dataops/data-engineering-questions-and-training.html#system-design",
+    "title": "Data Engineering Questions & Training",
+    "section": "System design",
+    "text": "System design\nThis section points at system design interview practice, including an API rate limiter and Twitter.\nHow to design a.\n\n\n\nSystem design\n\n\n\nHow would you design and implement an API rate limiter?\n\nThe twitter question\n\n\n\n\n\nThe twitter question",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#more-question-banks",
+    "href": "dataops/data-engineering-questions-and-training.html#more-question-banks",
+    "title": "Data Engineering Questions & Training",
+    "section": "More question banks",
+    "text": "More question banks\nThis section lists larger collections of data engineering interview questions.\n\nMore than 2000 questions for data engineers\n\n\n\n\nMore than 2000 questions for data engineers\n\n\n\nMore data engineering questions\n\n\n\n\nMore data engineering questions\n\n\n\nEven more qs\n\n\n\n\nEven more qs",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#references",
+    "href": "dataops/data-engineering-questions-and-training.html#references",
+    "title": "Data Engineering Questions & Training",
+    "section": "References",
+    "text": "References\nThis section lists reference docs, system design primers, CAP notes, and a podcast.\n\nDS leads\nSystem design interview q’s with solutions\nCap theorem, 2 (which is great), 3 (isn’t complete)\nACID, CAP, PACLEC\nWhy do we need Data engineering? (podcast)",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-engineering-questions-and-training.html#deprecated-links",
+    "href": "dataops/data-engineering-questions-and-training.html#deprecated-links",
+    "title": "Data Engineering Questions & Training",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\n\nThis address no longer opens: https://blog.panoply.io/etl-vs-elt-the-difference-is-in-the-how\n\nCan you explain the parquet file format? This address no longer opens: https://parquet.apache.org/documentation/latest/ found on archive\nJoin strategies #2. This address no longer opens: https://towardsdatascience.com/strategies-of-spark-join-c0e7b4572bcf\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Data Engineering Questions & Training</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/patterns.html",
+    "href": "dataops/patterns.html",
+    "title": "Data Patterns",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart II · DataOps\n\n\nChapter 21 of 24\n\n\n\n\n21\n\n\nData Patterns\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is about slowly changing dimensions, and what to do when a row changes.\n\nSlowly changing dimensions (SCD) by Adatis: what you can do when the information in your table changes, types 0 through 6.\n\n\n\nSlowly changing dimensions Credit: Adatis\n\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Data Patterns</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-architecture.html",
+    "href": "dataops/data-architecture.html",
+    "title": "Data Architecture",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart II · DataOps\n\n\nChapter 22 of 24\n\n\n\n\n22\n\n\nData Architecture\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is a short list of data-platform architectures and an introduction to domain-driven design.\n\n\nHow to build a modular data stack\nNielsen, a multi-petabyte data platform using EMR\nEvolving and scaling the data platform at Yotpo\nIntro to domain-driven design (DDD)\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Data Architecture</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-platforms.html",
+    "href": "dataops/data-platforms.html",
+    "title": "Data Platforms",
+    "section": "",
+    "text": "Databricks\nThis section covers Databricks concepts, courses, Spark API comparisons, optimizations, and best practices.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>Data Platforms</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-platforms.html#databricks",
+    "href": "dataops/data-platforms.html#databricks",
+    "title": "Data Platforms",
+    "section": "",
+    "text": "Databricks is ACID\n\n\n\n\nDatabricks is ACID\n\n\n\nDB Learning Library\n\nFree courses\nDocs Optimization recommendations\nComprehensive Guide to Optimize Databricks, Spark and Delta Lake Workloads\nDB for ML\nDB for Data Engineering\n\n(good) Introduction & Tutorial — cluster / notebook / table / SQL / DataFrame / connections\nmust know 7 concepts\n\n\n\n\nmust know 7 concepts\n\n\n\n\n\nmust know 7 concepts\n\n\n\nRDD vs Dataframe vs Dataset\n\n2016 official blog post\nlinkedin blog post\ncomparison on youtube\nRDDs vs. Dataframes vs. Datasets – What is the Difference and Why Should Data Engineers Care?\n\nOptimizations\n\nOptimization recommendations on Databricks\nComprehensive Guide to Optimize Databricks, Spark and Delta Lake Workloads\nWhy and How: Partitioning in Databricks\n\nBest Practices\n\nofficial docs",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>Data Platforms</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-platforms.html#deprecated-links",
+    "href": "dataops/data-platforms.html#deprecated-links",
+    "title": "Data Platforms",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nVector Search. This address no longer opens: https://www.databricks.com/training/catalog/new-capability-overview-vector-search-2535 found on archive\nHow I Use Caching in Databricks to Increase Performance and Save Costs. This address no longer opens: https://blog.det.life/caching-in-databricks-explained-68c07bf1f76b\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>Data Platforms</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-lineage.html",
+    "href": "dataops/data-lineage.html",
+    "title": "Data Lineage",
+    "section": "",
+    "text": "Good articles\nData lineage refers to the detailed history of data as it moves through various stages and transformations in an information system. It is essentially the life cycle of data, from its origins to its endpoint, including how it is modified and processed over time. Understanding data lineage is crucial for several reasons:\nTools and systems that manage data lineage collect metadata from various parts of data handling systems, providing a visual or documented trail of how data flows through software and systems, which transformations it undergoes, and how it is used in different analyses and decisions. This capability is particularly important in complex systems where data is handled across various platforms and services.\nThis section lists guides that explain data lineage in more depth.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Data Lineage</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-lineage.html#good-articles",
+    "href": "dataops/data-lineage.html#good-articles",
+    "title": "Data Lineage",
+    "section": "",
+    "text": "What is Data Lineage?\nData Lineage\nThe Complete Guide to Data Lineage: Benefits, Techniques, and Best Practices",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Data Lineage</span>"
+    ]
+  },
+  {
+    "objectID": "dataops/data-lineage.html#data-lineage-vendors",
+    "href": "dataops/data-lineage.html#data-lineage-vendors",
+    "title": "Data Lineage",
+    "section": "Data lineage vendors",
+    "text": "Data lineage vendors\nThis section lists vendors and open tools that manage data lineage.\n\n\nOctopai\nCollibra\nAzure Purview\nCloudera\nAlation\nApache Atlas\n\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DataOps",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Data Lineage</span>"
+    ]
+  },
+  {
+    "objectID": "parts/devops.html",
+    "href": "parts/devops.html",
+    "title": "DevOps",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\nPart III of VI\n\n\nIII\n\n\n\nPart three\n\n\nDevOps\n\n\n\n\n\n\n\n\nIn this part\n\n\n14 chapters\n\nStart Part III →\n\n\n01DevOps Strategy\n02DevOps Tools\n03Tutorials\n04Continuous Integration\n05Docker\n06Kubernetes\n07Cloud Objects\n08Key Value DB\n09API Gateway\n10Infrastructure As code\n11Logs\n12ELK\n13SLO\n14DevOps Courses\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps"
+    ]
+  },
+  {
+    "objectID": "devops/devops-strategy.html",
+    "href": "devops/devops-strategy.html",
+    "title": "DevOps Strategy",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart III · DevOps\n\n\nChapter 1 of 14\n\n\n\n\n01\n\n\nDevOps Strategy\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page points at eight DevOps strategies and how to put them in place.\n\n(good) 8 DevOps strategies and how to implement them (deprecated, found on archive)\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>DevOps Strategy</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/index.html",
+    "href": "devops/full-stack-and-ops/index.html",
+    "title": "DevOps Tools",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart III · DevOps\n\n\nChapter 2 of 14\n\n\n\n\n02\n\n\nDevOps Tools\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is the DevOps tools section.\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>DevOps Tools</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/tutorials.html",
+    "href": "devops/full-stack-and-ops/tutorials.html",
+    "title": "Tutorials",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart III · DevOps\n\n\nChapter 3 of 14\n\n\n\n\n03\n\n\nTutorials\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is two tutorials: an A/B serving setup, and a training-and-serving stack.\n\n\nKubernetes, scikit-learn, s2i, gcloud, and Seldon: random serving for A/B testing\nPolyaxon for training, an Argo package and deployment, and Seldon for serving\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Tutorials</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/continuous-integration.html",
+    "href": "devops/full-stack-and-ops/continuous-integration.html",
+    "title": "Continuous Integration",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart III · DevOps\n\n\nChapter 4 of 14\n\n\n\n\n04\n\n\nContinuous Integration\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page lists continuous integration products and a GitHub Actions example.\n\n\nTravis\nCircle CI\nTeamCity\nJenkins\nGitHub Actions\n\npoetry black pytest\n\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>Continuous Integration</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/docker.html",
+    "href": "devops/full-stack-and-ops/docker.html",
+    "title": "Docker",
+    "section": "",
+    "text": "S2i\nThis section is Source-to-Image, which builds Docker images out of git repos.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Docker</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/docker.html#s2i",
+    "href": "devops/full-stack-and-ops/docker.html#s2i",
+    "title": "Docker",
+    "section": "",
+    "text": "Builds Docker images out of gits",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Docker</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/docker.html#deprecated-links",
+    "href": "devops/full-stack-and-ops/docker.html#deprecated-links",
+    "title": "Docker",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nContainerize your ds environment using docker compose. This address no longer opens: https://towardsdatascience.com/containerize-your-whole-data-science-environment-or-anything-you-want-with-docker-compose-e962b8ce8ce5\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Docker</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/kubernetes.html",
+    "href": "devops/full-stack-and-ops/kubernetes.html",
+    "title": "Kubernetes",
+    "section": "",
+    "text": "Kubernetes\nThis section is beginner and advanced Kubernetes guides, plus a tools list.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Kubernetes</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/kubernetes.html#kubernetes",
+    "href": "devops/full-stack-and-ops/kubernetes.html#kubernetes",
+    "title": "Kubernetes",
+    "section": "",
+    "text": "For beginners:\n\n1, 2, 3, 4, 5, 6\n\nAdvanced\n\n1, 2, 3\n\nA list with all the tools",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Kubernetes</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/kubernetes.html#helm",
+    "href": "devops/full-stack-and-ops/kubernetes.html#helm",
+    "title": "Kubernetes",
+    "section": "Helm",
+    "text": "Helm\nThis section is Helm as the package manager for Kubernetes.\n\nPackage manager for Kubernetes",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Kubernetes</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/kubernetes.html#kubeflow",
+    "href": "devops/full-stack-and-ops/kubernetes.html#kubeflow",
+    "title": "Kubernetes",
+    "section": "Kubeflow",
+    "text": "Kubeflow\nThis section is Kubeflow intros, a presentation, and tutorials.\n\nYouTube — the easy way, intro, intro2, intro3\nReally good detailed article, for example it supports many serving options such as Seldon\npresentation\nTutorials:\n\nOfficial example\nStep by step tut\nreally detailed tut\nKF + Seldon on ec2",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Kubernetes</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/kubernetes.html#minikf",
+    "href": "devops/full-stack-and-ops/kubernetes.html#minikf",
+    "title": "Kubernetes",
+    "section": "MiniKF",
+    "text": "MiniKF\nThis section is MiniKF notes and a related YouTube video.\n\nyoutube",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Kubernetes</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/kubernetes.html#deprecated-links",
+    "href": "devops/full-stack-and-ops/kubernetes.html#deprecated-links",
+    "title": "Kubernetes",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nStep by step tut. This address no longer opens: https://codelabs.developers.google.com/codelabs/cloud-kubeflow-e2e-gis/index.html?index=..%2F..index#0 found on archive\nendtoend tut. This address no longer opens: https://journal.arrikto.com/an-end-to-end-ml-pipeline-on-prem-notebooks-kubeflow-pipelines-on-the-new-minikf-ee618b7dc7de\nreally detailed tut. This address no longer opens: https://towardsdatascience.com/how-to-create-and-deploy-a-kubeflow-machine-learning-pipeline-part-1-efea7a4b650f\nKF + Seldon on ec2. This address no longer opens: https://docs.seldon.io/projects/seldon-core/en/latest/examples/kubeflow_seldon_e2e_pipeline.html found on archive\nTutorial (MiniKF). This address no longer opens: https://journal.arrikto.com/an-end-to-end-ml-pipeline-on-prem-notebooks-kubeflow-pipelines-on-the-new-minikf-ee618b7dc7de\nROK - save snapshot of your env. This address no longer opens: https://journal.arrikto.com/arrikto-launches-rok-and-rok-registry-93d76eb0c3a2\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Kubernetes</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/cloud-objects.html",
+    "href": "devops/full-stack-and-ops/cloud-objects.html",
+    "title": "Cloud Objects",
+    "section": "",
+    "text": "AWS Lambda\nThis section compares Lambda with AWS Fargate.\nComparison against AWS Fargate.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>Cloud Objects</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/cloud-objects.html#aws-lambda",
+    "href": "devops/full-stack-and-ops/cloud-objects.html#aws-lambda",
+    "title": "Cloud Objects",
+    "section": "",
+    "text": "Newsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>Cloud Objects</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/key-value-db.html",
+    "href": "devops/full-stack-and-ops/key-value-db.html",
+    "title": "Key Value DB",
+    "section": "",
+    "text": "RabbitMQ\nThis section is RabbitMQ as a message broker, with beginner tutorials.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Key Value DB</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/key-value-db.html#rabbitmq",
+    "href": "devops/full-stack-and-ops/key-value-db.html#rabbitmq",
+    "title": "Key Value DB",
+    "section": "",
+    "text": "RabbitMQ is an open-source message-broker software that originally implemented the Advanced Message Queuing Protocol and has since been extended with a plug-in architecture to support Streaming Text Oriented Messaging Protocol, MQ Telemetry Transport, and other protocols.\n\n\nProducer broker, consumer — a tutorial on what is RMQ\nPart2.3 — Python code\nPart 3 — managing\nPart 4",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Key Value DB</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/key-value-db.html#activemq",
+    "href": "devops/full-stack-and-ops/key-value-db.html#activemq",
+    "title": "Key Value DB",
+    "section": "ActiveMQ",
+    "text": "ActiveMQ\nThis section is Apache ActiveMQ as a multi-protocol Java messaging server.\nApache ActiveMQ™ is the most popular open source, multi-protocol, Java-based messaging server.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Key Value DB</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/key-value-db.html#kafka",
+    "href": "devops/full-stack-and-ops/key-value-db.html#kafka",
+    "title": "Key Value DB",
+    "section": "Kafka",
+    "text": "Kafka\nThis section is Apache Kafka intros, comparisons, ZooKeeper notes, and an ML-in-Kafka tutorial.\nApache Kafka is a distributed event store and stream-processing platform.\n\nKafka 101 YouTube, event sourcing & event storage with Kafka — Confluent\nWeb\nMedium — really good short intro\nIntro, Intro 2\nKafka in a nutshell — But even these solutions came up short in some cases. For example, RabbitMQ stores messages in DRAM until the DRAM is completely consumed, at which point messages are written to disk, severely impacting performance.\nAlso, the routing logic of AMQP can be fairly complicated as opposed to Apache Kafka. For instance, each consumer simply decides which messages to read in Kafka.\nIn addition to message routing simplicity, there are places where developers and DevOps staff prefer Apache Kafka for its high throughput, scalability, performance, and durability; although, developers still swear by all three systems for various reasons.\nApache Kafka is a pub-sub messaging system. It uses ZooKeeper to detect crashes, to implement topic discovery, and to maintain production and consumption state for topics.\nTutorial on putting a model in Kafka and using ZooKeeper with code.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Key Value DB</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/key-value-db.html#ksqldb",
+    "href": "devops/full-stack-and-ops/key-value-db.html#ksqldb",
+    "title": "Key Value DB",
+    "section": "KSQLDB",
+    "text": "KSQLDB\nThis section is ksqlDB, which uses Kafka Streams to run queries over Kafka.\n\nKSQLDB 101 uses Kafka Streams to run queries over Kafka, youtube",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Key Value DB</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/key-value-db.html#zookeeper",
+    "href": "devops/full-stack-and-ops/key-value-db.html#zookeeper",
+    "title": "Key Value DB",
+    "section": "ZooKeeper",
+    "text": "ZooKeeper\nThis section is ZooKeeper intros, use cases, and how Kafka uses it for discovery.\n\nIntro 1, 2 — use cases, 3, 4\nWhat is 1, 2\nIt is a service discovery in a nutshell; Kafka is using it to allow discovery, registration etc of services. So that customers can subscribe and get their publication.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Key Value DB</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/key-value-db.html#deprecated-links",
+    "href": "devops/full-stack-and-ops/key-value-db.html#deprecated-links",
+    "title": "Key Value DB",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nseverely impacting performance. This address no longer opens: https://blog.mavenhive.in/which-one-to-use-and-when-rabbitmq-vs-apache-kafka-7d5423301b58 found on archive\nTutorial on putting a model in Kafka and using zoo keeper. This address no longer opens: https://towardsdatascience.com/putting-ml-in-production-i-using-apache-kafka-in-python-ce06b3a395c8\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Key Value DB</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/api-gateway.html",
+    "href": "devops/full-stack-and-ops/api-gateway.html",
+    "title": "API Gateway",
+    "section": "",
+    "text": "NGINX\nWhat is an API gateway?\nThis section is NGINX as web server, reverse proxy, load balancer, and API gateway.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>API Gateway</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/api-gateway.html#nginx",
+    "href": "devops/full-stack-and-ops/api-gateway.html#nginx",
+    "title": "API Gateway",
+    "section": "",
+    "text": "NGINX is open source software for web serving, reverse proxying, caching, load balancing, media streaming, and more. It started out as a web server designed for maximum performance and stability. In addition to its HTTP server capabilities, NGINX can also function as a proxy server for email (IMAP, POP3, and SMTP) and a reverse proxy and load balancer for HTTP, TCP, and UDP servers.\nCloudflare on what is a reverse proxy\nFrom the NGINX blog:\n\nOne advantage of using NGINX as an API gateway (deprecated, found on archive) is that it can perform that role while simultaneously acting as a reverse proxy, load balancer, and web server for existing HTTP traffic. If NGINX is already part of your application delivery stack then it is generally unnecessary to deploy a separate API gateway",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>API Gateway</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/api-gateway.html#deprecated-links",
+    "href": "devops/full-stack-and-ops/api-gateway.html#deprecated-links",
+    "title": "API Gateway",
+    "section": "Deprecated links",
+    "text": "Deprecated links\n\n\n\n\n\n\nWarning\n\n\n\nThese links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.\n\n\n\nwhat is. This address no longer opens: https://www.javatpoint.com/introduction-to-api-gateways found on archive\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>API Gateway</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/infrastructure-as-code.html",
+    "href": "devops/full-stack-and-ops/infrastructure-as-code.html",
+    "title": "Infrastructure As code",
+    "section": "",
+    "text": "Terraform\nThis section is Terraform video courses and a comparison with Ansible.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>Infrastructure As code</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/infrastructure-as-code.html#terraform",
+    "href": "devops/full-stack-and-ops/infrastructure-as-code.html#terraform",
+    "title": "Infrastructure As code",
+    "section": "",
+    "text": "youtube course\nTerraform vs Ansible\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>Infrastructure As code</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/logs.html",
+    "href": "devops/full-stack-and-ops/logs.html",
+    "title": "Logs",
+    "section": "",
+    "text": "Logz.io\nThis section is Logz.io intro and overview videos.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Logs</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/logs.html#logz.io",
+    "href": "devops/full-stack-and-ops/logs.html#logz.io",
+    "title": "Logs",
+    "section": "",
+    "text": "Intro\nWhat is\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Logs</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/elk.html",
+    "href": "devops/full-stack-and-ops/elk.html",
+    "title": "ELK",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart III · DevOps\n\n\nChapter 12 of 14\n\n\n\n\n12\n\n\nELK\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is the ELK stack: Elasticsearch, Logstash, and Kibana, plus related intros.\n\n\nElastic on ELK —\n\nSo, what is the ELK Stack? “ELK” is the acronym for three open source projects: Elasticsearch, Logstash, and Kibana. Elasticsearch is a search and analytics engine. Logstash is a server‑side data processing pipeline that ingests data from multiple sources simultaneously, transforms it, and then sends it to a “stash” like Elasticsearch. Kibana lets users visualize data with charts and graphs in Elasticsearch. The Elastic Stack is the next evolution of the ELK Stack.\n\nLogz.io on ELK\nHackernoon intro\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>ELK</span>"
+    ]
+  },
+  {
+    "objectID": "devops/full-stack-and-ops/slo.html",
+    "href": "devops/full-stack-and-ops/slo.html",
+    "title": "SLO",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart III · DevOps\n\n\nChapter 13 of 14\n\n\n\n\n13\n\n\nSLO\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page points at Sloth, a generator for Prometheus service level objectives.\n\nSloth, GitHub\n\nEasy and simple Prometheus SLO (service level objectives) generator\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>SLO</span>"
+    ]
+  },
+  {
+    "objectID": "devops/devops-courses.html",
+    "href": "devops/devops-courses.html",
+    "title": "DevOps Courses",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart III · DevOps\n\n\nChapter 14 of 14\n\n\n\n\n14\n\n\nDevOps Courses\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is a short course list for Docker, Kubernetes, Helm, Terraform, and Argo.\n\n\nDocker in 2 hours\nKubernetes crash course\nHelm\n\nWhat is Helm\nHelm Charts\n\nWhat is minikube\nTerraform for beginners\nArgo\n\nEvents\nWorkflows & Pipelines\nArgo CD\nRollouts\nHow to harness all of the above together\n\nBitnami — K8S secrets in GitHub\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevOps",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>DevOps Courses</span>"
+    ]
+  },
+  {
+    "objectID": "parts/devsecops.html",
+    "href": "parts/devsecops.html",
+    "title": "DevSecOps",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\nPart IV of VI\n\n\nIV\n\n\n\nPart four\n\n\nDevSecOps\n\n\n\n\n\n\n\n\nIn this part\n\n\n3 chapters\n\nStart Part IV →\n\n\n01Definitions\n02Tools\n03Concepts\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevSecOps"
+    ]
+  },
+  {
+    "objectID": "devsecops/tbd.html",
+    "href": "devsecops/tbd.html",
+    "title": "Definitions",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart IV · DevSecOps\n\n\nChapter 1 of 3\n\n\n\n\n01\n\n\nDefinitions\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is three definitions of DevSecOps.\n\n\nWhat is DevSecOps, by Red Hat\nWhat is DevSecOps? by XenonStack\nExplained, a venture-capital perspective by Kris Przybylak\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevSecOps",
+      "<span class='chapter-number'>56</span>  <span class='chapter-title'>Definitions</span>"
+    ]
+  },
+  {
+    "objectID": "devsecops/tools.html",
+    "href": "devsecops/tools.html",
+    "title": "Tools",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart IV · DevSecOps\n\n\nChapter 2 of 3\n\n\n\n\n02\n\n\nTools\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page points at Atlassian’s list of DevSecOps tools.\n\nTools by Atlassian\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevSecOps",
+      "<span class='chapter-number'>57</span>  <span class='chapter-title'>Tools</span>"
+    ]
+  },
+  {
+    "objectID": "devsecops/concepts.html",
+    "href": "devsecops/concepts.html",
+    "title": "Concepts",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart IV · DevSecOps\n\n\nChapter 3 of 3\n\n\n\n\n03\n\n\nConcepts\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page points at a simplified set of information-security concepts.\n\n(cool) Simplified concepts of infosec by Rohit and Anshu.\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "DevSecOps",
+      "<span class='chapter-number'>58</span>  <span class='chapter-title'>Concepts</span>"
+    ]
+  },
+  {
+    "objectID": "parts/architecture.html",
+    "href": "parts/architecture.html",
+    "title": "Architecture",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\nPart V of VI\n\n\nV\n\n\n\nPart five\n\n\nArchitecture\n\n\n\n\n\n\n\n\nIn this part\n\n\n3 chapters\n\nStart Part V →\n\n\n01Problems\n02Development Concepts\n03System Design\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "Architecture"
+    ]
+  },
+  {
+    "objectID": "architecture/problems.html",
+    "href": "architecture/problems.html",
+    "title": "Problems",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart V · Architecture\n\n\nChapter 1 of 3\n\n\n\n\n01\n\n\nProblems\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is about the signs of a distributed monolith.\n\n6 symptoms of a distributed monolith: in general, coupling of services, deployments, versions, and dependencies, and sharing the same queues, databases, storage, and messaging systems, by Ben Brazier.\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "Architecture",
+      "<span class='chapter-number'>59</span>  <span class='chapter-title'>Problems</span>"
+    ]
+  },
+  {
+    "objectID": "architecture/development-concepts.html",
+    "href": "architecture/development-concepts.html",
+    "title": "Development Concepts",
+    "section": "",
+    "text": "Patterns\nThis section is a curated list of software and architectural design patterns.",
+    "crumbs": [
+      "Architecture",
+      "<span class='chapter-number'>60</span>  <span class='chapter-title'>Development Concepts</span>"
+    ]
+  },
+  {
+    "objectID": "architecture/development-concepts.html#patterns",
+    "href": "architecture/development-concepts.html#patterns",
+    "title": "Development Concepts",
+    "section": "",
+    "text": "Software and architectural design patterns\n\n\n\n\nDovAmir Credit: copied from the original hosted image.",
+    "crumbs": [
+      "Architecture",
+      "<span class='chapter-number'>60</span>  <span class='chapter-title'>Development Concepts</span>"
+    ]
+  },
+  {
+    "objectID": "architecture/development-concepts.html#programming-concepts",
+    "href": "architecture/development-concepts.html#programming-concepts",
+    "title": "Development Concepts",
+    "section": "Programming concepts",
+    "text": "Programming concepts\nThis section is dependency injection and the SOLID principles of object-oriented design.\nDependency injection — based on SOLID the class should do one thing, so we are letting other classes create 3rd party/class objects for us instead of doing it internally, either by init passing or by injecting in runtime.\nSOLID — the five principles of object oriented.\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "Architecture",
+      "<span class='chapter-number'>60</span>  <span class='chapter-title'>Development Concepts</span>"
+    ]
+  },
+  {
+    "objectID": "architecture/system-design.html",
+    "href": "architecture/system-design.html",
+    "title": "System Design",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart V · Architecture\n\n\nChapter 3 of 3\n\n\n\n\n03\n\n\nSystem Design\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThis page is a reading and video list for system design interviews, scalability, and guided practice.\n\n\n(Amazing) System Design in a Hurry\n(Amazing) System Design and architecture\n\n\n\n\nPuncsky Credit: copied from the original hosted image.\n\n\n\nHired in tech — high level\nEpisode 06: Intro to Architecture and Systems Design Interviews — an approach\nSystem design template\nRAG SD\nJordan\n\nDistributed Job Scheduler\nDistributed Locking\nRate Limiter\n\n(great) System Design Primer — Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.\nCS75 (Summer 2012) Lecture 9 Scalability Harvard Web Development David Malan\nScalability\n\na word about\nscalability for dummies 1 2 3 4\n(good for topics) Scalability, Availability & Stability Patterns\n(good) Use Back-of-the-envelope-calculations to Choose the Best Design\n\nSystem Design Guided Practice — AI-Powered platform provided guided practice on system design problem and behavior questions like the way you do at Leetcode.\nPracHub System Design Practice — Company-tagged interview prompts for timed, answer-first practice.\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "Architecture",
+      "<span class='chapter-number'>61</span>  <span class='chapter-title'>System Design</span>"
+    ]
+  },
+  {
+    "objectID": "parts/appendix.html",
+    "href": "parts/appendix.html",
+    "title": "Appendix",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\nPart VI of VI\n\n\nVI\n\n\n\nPart six\n\n\nAppendix\n\n\n\n\n\n\n\n\nIn this part\n\n\n1 chapters\n\nStart Part VI →\n\n\n01How the makeover was done\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "readme/makeover.html",
+    "href": "readme/makeover.html",
+    "title": "How the makeover was done",
+    "section": "",
+    "text": "Everything new I write, by email\n\n\n\nSubscribe\n\n\n\n\n\n\n\nPart VI · Appendix\n\n\nChapter 1 of 1\n\n\n\n\n01\n\n\nHow the makeover was done\n\n\n\n\nDr. Ori Cohen\n\n\nDownload this chapter (PDF)\n\n\n\n\n\nThe book pages were rewritten in place. The table of contents was not edited.\nNo unused file was deleted. Every content page was already in the table of contents.\nSentences were rewritten into clearer English.\nFacts, quotes, formulas, links, and images were kept.\nEach page was written with sections, subsections, and subsubsections where a part sits inside the level above.\nA heading was added only to name a block already on the page.\nExisting sections were ordered so the basics come before anything that depends on them.\nEach section, subsection, and subsubsection opens with one plain-English sentence saying what that part is about.\nA formula was written as GitBook math, and a passage already in quotation marks was written as a quote.\nA video that is its own block and still plays was embedded, and a link to another page in this book was written as a page link when the file was exact.\nEvery figure has a caption, taken from the words next to the image, or from the heading when those words do not name the picture. An existing caption was rewritten into clearer English.\nAn image copied from the web has a credit line. The credit is a source the notes already name, or the address the file was copied from.\nTabs, columns, steppers, cards, expandables, hints, task lists, file blocks, and diagrams were used when the notes already had that shape.\nA Deprecated links section was added only where a link or an image no longer works.\nThat section keeps the original wording and the dead address.\nA replacement was used only when it was the same page, paper, file, or image, or the same article matched by title, by sentences, or by both.\nGoogle-hosted images that still loaded were saved into the book’s image folder.\nPages now point at those saved files.\nEvery rewritten link and every local image was checked again.\nEach page was compared with its original before the next page was started, and anything lost or added outside the plan was corrected.\nAn address that the edit broke was put back.\nTowards Data Science links were searched on Medium, and only the same article was used.\nThis book had no wrong-credit note, no TODO, and no did-not-watch note. One systemML notebooks item was marked didnt read. That address does not open, so the note stays with the address under Deprecated links.\nA replacement article names its author when the article itself gives that name.\n\nThere are 738 URL occurrences in the rewritten pages. One address used twice counts twice, and one occurrence can sit in more than one row.\n\nChanged: 80 addresses in the rewritten pages are not the address that was there.\nBroken: 22 addresses are dead and sit in Deprecated links, with no working replacement in the body.\nFixed: 78 addresses were dead or pointed at the old Towards Data Science site, and the body now has a working address for the same thing.\nWeb searched and found: 56 searches found the same article, and that address is in the body.\nWeb searched and not found: 3 searches were run and no same article was found.\nPaywalled: 160 pages stay in the body and are behind a membership or login wall, such as Medium.\nOthers: 531 addresses were already fine and were left as they were, or they do not fit the rows above.\n\n\n\n\n\n\n\nNewsletter\n\n\nEverything new I write, by email\n\n\nNew articles, news of the book and additions to the compendiums, on AI and leading the teams that build it.\n\n\n\n\n\nSubscribe\n\n\nFree. Unsubscribe at any time.",
+    "crumbs": [
+      "Appendix",
+      "<span class='chapter-number'>62</span>  <span class='chapter-title'>How the makeover was done</span>"
+    ]
+  }
+]
